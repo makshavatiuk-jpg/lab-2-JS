@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Бібліотека «Слово» — книга дня, каталог книг, обрані книги, правила користування, онлайн-замовлення та відповіді на поширені запитання.">
+  <title>Бібліотека «Слово» — каталог і замовлення книг</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-body-tertiary">
+  <a href="#main" class="visually-hidden-focusable position-absolute top-0 start-0 m-2 btn btn-light z-3">
+    Перейти до вмісту
+  </a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top" aria-label="Головна навігація">
+      <div class="container-fluid d-flex flex-wrap align-items-center gap-2">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+          <i class="bi bi-book-fill fs-3 text-warning" aria-hidden="true"></i>
+          <span>Бібліотека</span>
+        </a>
+
+        <ul class="navbar-nav ms-auto flex-row flex-wrap gap-3">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Головна</a></li>
+          <li class="nav-item"><a class="nav-link" href="#book-day">Книга дня</a></li>
+          <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tracker">Обрані книги</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">Питання</a></li>
+          <li class="nav-item"><a class="nav-link" href="#order">Замовити</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero-bg py-5" aria-labelledby="hero-title">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-7">
+            <span class="badge text-bg-warning text-dark mb-3">
+              <i class="bi bi-clock-history me-1" aria-hidden="true"></i>Відкрита щодня 9:00–20:00
+            </span>
+            <h1 class="display-4 fw-bold" id="hero-title">Бібліотека</h1>
+            <p class="lead mt-3">
+              Місце, де можна знайти книги
+            </p>
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <a href="#catalog" class="btn btn-primary btn-lg">
+                <i class="bi bi-grid me-1" aria-hidden="true"></i>Переглянути каталог
+              </a>
+              <a href="#order" class="btn btn-outline-dark btn-lg">
+                <i class="bi bi-journal-plus me-1" aria-hidden="true"></i>Замовити книгу
+              </a>
+            </div>
+            <p class="mt-4 mb-0 small text-body-secondary">
+              <span class="badge bg-success">Безкоштовний доступ</span>
+              <span class="badge bg-info text-dark">Книги щодня</span>
+            </p>
+          </div>
+          <div class="col-12 col-lg-5">
+            <img src="assets/slides/hall.svg" class="img-fluid rounded-4 shadow" alt="Читальний зал бібліотеки">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book-day" class="container py-4" aria-labelledby="book-day-title">
+      <div class="bg-body p-3 p-md-4 rounded-3 border">
+        <h2 class="h5 mb-3" id="book-day-title"><i class="bi bi-stars me-2 text-warning" aria-hidden="true"></i>Книга дня</h2>
+        <div id="book-of-the-day" class="alert alert-light border mb-0" role="status" aria-live="polite">
+          <div class="d-flex align-items-center gap-2">
+            <div class="spinner-border spinner-border-sm text-primary" role="status" aria-hidden="true"></div>
+            <span>Завантажуємо книгу дня…</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="container py-5" aria-labelledby="catalog-title">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+        <div>
+          <h2 class="h2 mb-1" id="catalog-title">Каталог книг</h2>
+          <p class="text-body-secondary mb-0">Оберіть книгу</p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-xl-4">
+          <article class="card h-100 shadow-sm border-0">
+            <div class="ratio ratio-4x3">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg1BKNLgADvQAouq26elcujAKNmh6pQux7u8I07H5uog&s=10" class="card-img-top cover-img" alt="Обкладинка книги «Кобзар»">
+            </div>
+            <div class="card-body p-4">
+              <h3 class="h5 card-title mb-1">Кобзар</h3>
+              <p class="card-text text-body-secondary small mb-2">Тарас Шевченко</p>
+              <p class="card-text">Вірші, що стали частиною української ідентичності.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 px-4 pb-4 pt-0">
+              <div class="form-check">
+                <input class="form-check-input track-checkbox" type="checkbox" id="pick-kobzar">
+                <label class="form-check-label small" for="pick-kobzar">Обрати книгу</label>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-4">
+          <article class="card h-100 shadow-sm border-0">
+            <div class="ratio ratio-4x3">
+              <img src="https://content2.rozetka.com.ua/goods/images/big/664118270.jpg" class="card-img-top cover-img" alt="Обкладинка книги «Маленький принц»">
+            </div>
+            <div class="card-body p-4">
+              <h3 class="h5 card-title mb-1">Маленький принц</h3>
+              <p class="card-text text-body-secondary small mb-2">Антуан де Сент-Екзюпері</p>
+              <p class="card-text">Філософська казка про дружбу, відповідальність і те, що справді важливо.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 px-4 pb-4 pt-0">
+              <div class="form-check">
+                <input class="form-check-input track-checkbox" type="checkbox" id="pick-prince">
+                <label class="form-check-label small" for="pick-prince">Обрати книгу</label>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-4">
+          <article class="card h-100 shadow-sm border-0">
+            <div class="ratio ratio-4x3">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_-lXg__5PT2KdcCe4u0oYUl2xjzWTNrQacwV6KZNxigC1b386YahFqLfo&s=10" class="card-img-top cover-img" alt="Обкладинка книги «Лісова школа»">
+            </div>
+            <div class="card-body p-4">
+              <h3 class="h5 card-title mb-1">Лісова школа</h3>
+              <p class="card-text text-body-secondary small mb-2">Всеволод Нестайко</p>
+              <p class="card-text">Весела історія про школу тварин у лісі.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 px-4 pb-4 pt-0">
+              <div class="form-check">
+                <input class="form-check-input track-checkbox" type="checkbox" id="pick-forest-school">
+                <label class="form-check-label small" for="pick-forest-school">Обрати книгу</label>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tracker" class="container py-4" aria-labelledby="tracker-title">
+      <div class="container bg-body p-3 p-md-4 rounded-3 border">
+        <h2 class="h2 mb-1" id="tracker-title">Обрані книги</h2>
+        <p class="text-body-secondary small mb-4">Позначте книгу в каталозі — вона з’явиться тут. Зніміть прапорець або натисніть «видалити», щоб прибрати вибір.</p>
+
+        <div class="container">
+          <h1 class="h4">Обрані книги</h1>
+          <div>Обрано книг: <label id="tracked" class="fw-bold text-primary">0</label></div>
+
+          <ul id="todo-list" class="list-unstyled my-3">
+            <li id="empty-selection" class="text-body-secondary small">Книг ще не обрано. Позначте потрібну книгу в каталозі вище.</li>
+          </ul>
+
+          <button id="order-selected" class="btn btn-success" type="button">
+            <i class="bi bi-send me-1" aria-hidden="true"></i>Перейти до замовлення
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules" class="bg-body py-4" aria-labelledby="rules-title">
+      <div class="container">
+        <h2 class="h5 mb-1" id="rules-title"><i class="bi bi-journal-text me-2 text-primary" aria-hidden="true"></i>Правила користування</h2>
+        <p class="text-body-secondary small mb-2">Терміни видачі, продовження та повернення книг.</p>
+        <ul class="mb-0 small text-body-secondary">
+          <li>Книги видаються за читацьким квитком.</li>
+          <li>Термін користування до 30 днів.</li>
+          <li>Повертайте видання у тому ж стані, у якому отримали.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="container py-5" aria-labelledby="faq-title">
+      <h2 class="h2 mb-3" id="faq-title">Поширені запитання</h2>
+
+      <div class="faq-list mt-4">
+        <details class="faq-item" open>
+          <summary class="faq-question"><i class="bi bi-question-circle me-2 text-primary" aria-hidden="true"></i>Як взяти книгу?</summary>
+          <div class="faq-answer">Знайдіть книгу в каталозі, позначте «Обрати книгу» і залиште заявку. Ми підготуємо видання у бібліотеці.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question"><i class="bi bi-question-circle me-2 text-primary" aria-hidden="true"></i>Скільки книг можна взяти одночасно?</summary>
+          <div class="faq-answer">До 5 книг одночасно на термін до 30 днів.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question"><i class="bi bi-question-circle me-2 text-primary" aria-hidden="true"></i>Як обрати книгу для замовлення?</summary>
+          <div class="faq-answer">Позначте книги прапорами в каталозі.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question"><i class="bi bi-question-circle me-2 text-primary" aria-hidden="true"></i>Як продовжити термін?</summary>
+          <div class="faq-answer">Напишіть на електронну пошту або зателефонуйте.</div>
+        </details>
+      </div>
+    </section>
+
+    <section id="order" class="bg-body py-5" aria-labelledby="order-title">
+      <div class="container">
+        <h2 class="h2 mb-3" id="order-title">Замовлення книги</h2>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-lg-8">
+            <form id="order-form" class="bg-body-tertiary p-3 p-md-4 rounded-3 border">
+              <div class="mb-3">
+                <label for="name" class="form-label fw-semibold">Ім’я:</label>
+                <input type="text" class="form-control" id="name" name="name"
+                       placeholder="Введіть ім’я" autocomplete="name" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label fw-semibold">Email:</label>
+                <input type="email" class="form-control" id="email" name="email"
+                       placeholder="Введіть email" autocomplete="email" required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Книги з вашого вибору:</label>
+                <div id="order-books" class="bg-body p-3 rounded-3 border">
+                  <p id="order-books-empty" class="small text-body-secondary mb-0">
+                    Спочатку оберіть книги в каталозі — вони з’являться тут автоматично.
+                    <a href="#catalog">Перейти до каталогу</a>
+                  </p>
+                </div>
+                <input type="hidden" id="book" name="book">
+              </div>
+
+              <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" id="agree" required>
+                <label class="form-check-label" for="agree">Погоджуюся з правилами бібліотеки</label>
+              </div>
+
+              <button type="submit" class="btn btn-success btn-lg px-4">
+                <i class="bi bi-send me-1" aria-hidden="true"></i>Надіслати заявку
+              </button>
+
+              <div id="order-result" class="alert alert-success mt-3 d-none" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white py-5 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h2 class="h5"><i class="bi bi-book-fill text-warning me-2" aria-hidden="true"></i>Бібліотека «Слово»</h2>
+          <p class="small text-white-50 mb-0">Книги, знання й тиша міста — щодня з 9:00 до 20:00.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h6 text-uppercase text-white-50">Контакти</h2>
+          <ul class="list-unstyled small mb-0">
+            <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>вул. Книжкова, 12</li>
+            <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:slovo@example.ua" class="text-white">slovo@example.ua</a></li>
+            <li><i class="bi bi-telephone me-2" aria-hidden="true"></i><a href="tel:+380441234567" class="text-white">+38 044 123 45 67</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h6 text-uppercase text-white-50">Розділи</h2>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="#book-day" class="text-white">Книга дня</a></li>
+            <li><a href="#catalog" class="text-white">Каталог книг</a></li>
+            <li><a href="#tracker" class="text-white">Обрані книги</a></li>
+            <li><a href="#faq" class="text-white">Поширені запитання</a></li>
+            <li><a href="#order" class="text-white">Замовити книгу</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary-subtle my-4">
+      <p class="small text-white-50 mb-0">© 2026 Бібліотека «Слово». Лабораторна робота №2 — jQuery.</p>
+    </div>
+  </footer>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
